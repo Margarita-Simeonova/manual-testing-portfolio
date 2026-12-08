@@ -12,9 +12,9 @@ Manual testing of the login form on [Practice Test Automation](https://practicet
 - Cross-browser and mobile viewport (regression)
 
 ## Project structure
-| [test-plan.md](test-plan.md) | Scope, approach, environment, entry/exit criteria |
 | Folder | Content |
 |---|---|
+| [test-plan.md](test-plan.md) | Scope, approach, environment, entry/exit criteria |
 | [test-cases](test-cases/) | Test cases: positive, negative and regression suite |
 | [test-execution](test-execution/) | Results of each test run (Pass / Fail / Blocked) |
 | [bug-reports](bug-reports/) | One file per bug found |
