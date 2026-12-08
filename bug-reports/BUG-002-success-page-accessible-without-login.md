@@ -27,7 +27,8 @@ No redirect. The success page is displayed with the text "Congratulations studen
 Any page that should be visible only after login can be opened directly by URL. In a real application this exposes protected content to unauthenticated users.
 
 ## Attachments
-<!-- drag the TC-N12 screenshot from Qase here -->
+<img width="1360" height="768" alt="image" src="https://github.com/user-attachments/assets/910378ac-9122-419e-a7ca-eee5ad673d28" />
+
 
 ## Notes
 The page is served without any session check (no cookies are set). The login page itself works correctly (TC-N01, TC-N02 passed).
