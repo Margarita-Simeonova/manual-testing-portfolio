@@ -33,7 +33,7 @@ Expected results marked **(to confirm)** are not stated on the page; the actual 
 | 1 | Open the login page | https://practicetestautomation.com/practice-test-login/ | Login page is displayed with Username, Password and Submit |
 | 2 | Type username into the Username field | student | – |
 | 3 | Type password into the Password field | Password123 | – |
-| 4 | Press Enter while focus is in the Password field | – | Same result as TC-P01 (to confirm) |
+| 4 | Press Enter while focus is in the Password field | – | Login with valid credentials via Enter key - didn't work |
 
 ### TC-P03: Log out after successful login
 
