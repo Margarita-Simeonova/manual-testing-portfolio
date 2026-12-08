@@ -5,7 +5,7 @@
 **Test management:** test cases are also maintained in Qase (suite *Login Page*).
 
 Priority: High = blocks login or exposes a security risk · Medium = wrong behaviour with a workaround · Low = cosmetic.  
-Expected results marked **(to confirm)** are not stated on the page; the actual behaviour is recorded during execution.
+Expected results not stated on the page were confirmed in the [test run of 2026-12-08](../test-execution/test-run-2026-12-08.md).
 
 ---
 
@@ -33,7 +33,7 @@ Expected results marked **(to confirm)** are not stated on the page; the actual 
 | 1 | Open the login page | https://practicetestautomation.com/practice-test-login/ | Login page is displayed with Username, Password and Submit |
 | 2 | Type username into the Username field | student | – |
 | 3 | Type password into the Password field | Password123 | – |
-| 4 | Press Enter while focus is in the Password field | – | Login with valid credentials via Enter key - didn't work |
+| 4 | Press Enter while focus is in the Password field | – | Same result as TC-P01 |
 
 ### TC-P03: Log out after successful login
 
@@ -113,7 +113,7 @@ Expected results marked **(to confirm)** are not stated on the page; the actual 
 | 1 | Open the login page | https://practicetestautomation.com/practice-test-login/ | Login page is displayed with Username, Password and Submit |
 | 2 | Type username into the Username field | incorrectUser | – |
 | 3 | Type password into the Password field | incorrectPassword | – |
-| 4 | Click the Submit button | – | Login fails; one error message is shown (to confirm which one) |
+| 4 | Click the Submit button | – | Login fails; error 'Your username is invalid!' is displayed (username is checked first) |
 
 ### TC-N04: Both fields empty
 
@@ -124,7 +124,7 @@ Expected results marked **(to confirm)** are not stated on the page; the actual 
 |---|---|---|---|
 | 1 | Open the login page | https://practicetestautomation.com/practice-test-login/ | Login page is displayed with Username, Password and Submit |
 | 2 | Leave Username and Password empty | (empty) / (empty) | – |
-| 3 | Click the Submit button | – | Login fails; an error message is shown (to confirm) |
+| 3 | Click the Submit button | – | Login fails; error 'Your username is invalid!' is displayed |
 
 ### TC-N05: Empty username, valid password
 
@@ -158,7 +158,7 @@ Expected results marked **(to confirm)** are not stated on the page; the actual 
 | 1 | Open the login page | https://practicetestautomation.com/practice-test-login/ | Login page is displayed with Username, Password and Submit |
 | 2 | Type username into the Username field | Student | – |
 | 3 | Type password into the Password field | Password123 | – |
-| 4 | Click the Submit button | – | Login fails with the username error (to confirm) |
+| 4 | Click the Submit button | – | Error 'Your username is invalid!' is displayed; user stays on the login page |
 
 ### TC-N08: Password is case-sensitive
 
@@ -182,7 +182,7 @@ Expected results marked **(to confirm)** are not stated on the page; the actual 
 | 1 | Open the login page | https://practicetestautomation.com/practice-test-login/ | Login page is displayed with Username, Password and Submit |
 | 2 | Type username into the Username field | ' student ' (with spaces) | – |
 | 3 | Type password into the Password field | Password123 | – |
-| 4 | Click the Submit button | – | Consistent behaviour: spaces are trimmed and login succeeds, or the username error is shown (to confirm) |
+| 4 | Click the Submit button | – | Spaces are not trimmed: error 'Your username is invalid!' is displayed |
 
 ### TC-N10: SQL injection in username
 
@@ -215,7 +215,7 @@ Expected results marked **(to confirm)** are not stated on the page; the actual 
 
 | # | Action | Test data | Expected result |
 |---|---|---|---|
-| 1 | Paste the success page URL into the address bar and press Enter | https://practicetestautomation.com/logged-in-successfully/ | User is redirected to the login page and cannot see the success page (to confirm) |
+| 1 | Paste the success page URL into the address bar and press Enter | https://practicetestautomation.com/logged-in-successfully/ | User is redirected to the login page and cannot see the success page |
 
 ### TC-N13: Browser Back after Log out
 
@@ -225,7 +225,7 @@ Expected results marked **(to confirm)** are not stated on the page; the actual 
 | # | Action | Test data | Expected result |
 |---|---|---|---|
 | 1 | Click the Log out button | – | Login page is displayed |
-| 2 | Press the browser Back button | – | The success page is not shown again as a logged-in session (to confirm) |
+| 2 | Press the browser Back button | – | The success page is not shown again as a logged-in session |
 
 ---
 
